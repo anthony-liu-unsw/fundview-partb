@@ -1,0 +1,7 @@
+metric,value
+neutral_share_baseline,0.488456037594497
+neutral_share_extended,0.4479193625280937
+moved_off_neutral,0.041374378532997344
+moved_onto_neutral,0.0008377034665940203
+sign_flips,0.013069536198324593
+pearson_correlation,0.8703051564564185
